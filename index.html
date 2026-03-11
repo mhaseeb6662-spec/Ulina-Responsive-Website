@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ulina</title>
+    <!-- fontfamily jost -->
+     <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+     
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="new_banner1-removebg-preview.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg  py-3 fixed-top main-navbar">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="#">
+    <i class="fa-solid fa-u"></i> 
+        Ulina</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+      <!-- Menu -->
+      <ul class="navbar-nav mb-2 mb-lg-0 gap-lg-3 m-auto">
+        <ul class="navbar-nav ms-lg-auto me-md-auto me-sm-auto me-auto">
+
+  <!-- Home Dropdown -->
+  <li class="nav-item dropdown">
+    <a class="nav-link active" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+      Home<i class="fa-solid fa-angle-down drop"></i>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="homeDropdown">
+      <li><a class="dropdown-item" href="#">Home 1</a></li>
+      <li><a class="dropdown-item" href="#">Home 2</a></li>
+      <li><a class="dropdown-item" href="#">Home 3</a></li>
+    </ul>
+  </li>
+
+  <!-- Categories Dropdown -->
+  <li class="nav-item dropdown">
+    <a class="nav-link" href="#" id="categoriesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+      Categories<i class="fa-solid fa-angle-down drop"></i>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="categoriesDropdown">
+      <li><a class="dropdown-item" href="#">Dogs</a></li>
+      <li><a class="dropdown-item" href="#">Cats</a></li>
+      <li><a class="dropdown-item" href="#">Accessories</a></li>
+    </ul>
+  </li>
+
+</ul>
+    <li class="nav-item"><a class="nav-link" href="#">Shop</a></li>
+      <li class="nav-item dropdown">
+  <a class="nav-link" href="#" id="pagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Pages<i class="fa-solid fa-angle-down drop"></i>
+  </a>
+  <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+    <li><a class="dropdown-item" href="#">Page 1</a></li>
+    <li><a class="dropdown-item" href="#">Page 2</a></li>
+    <li><a class="dropdown-item" href="#">Page 3</a></li>
+  </ul>
+</li>
+        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+
+      <!-- Right Side -->
+      <div class="ms-auto d-flex align-items-center gap-4 navbar-right">
+
+        <!-- Social -->
+        <div class="d-flex gap-2 social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+         <span> <a href="#"><i class="fab fa-instagram"></i></a></span>
+        </div>
+
+        <!-- Language -->
+       <div class="lang-currency d-flex gap-3">
+
+  <!-- Language Dropdown -->
+  <div class="dropdown">
+    <a class="nav-link" href="#" id="langDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+      ENG<i class="fa-solid fa-angle-down"></i>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="langDropdown">
+      <li><a class="dropdown-item" href="#">ENG</a></li>
+      <li><a class="dropdown-item" href="#">ESP</a></li>
+      <li><a class="dropdown-item" href="#">FR</a></li>
+    </ul>
+  </div>
+
+  <!-- Currency Dropdown -->
+  <div class="dropdown">
+    <a class="nav-link" href="#" id="currencyDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+      USD<i class="fa-solid fa-angle-down"></i>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="currencyDropdown">
+      <li><a class="dropdown-item" href="#">USD</a></li>
+      <li><a class="dropdown-item" href="#">EUR</a></li>
+      <li><a class="dropdown-item" href="#">GBP</a></li>
+    </ul>
+  </div>
+
+</div>
+
+
+        <!-- Icons -->
+        <div class="icon-group">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <i class="fa-solid fa-user"></i>
+        </div>
+        <div class="cart">
+  <i class="fa-solid fa-basket-shopping"></i>
+  <span class="badge">2</span>
+</div>
+
+
+        <!-- Helpline -->
+        <div class="headphone-box">
+          <i class="fa-solid fa-headphones"></i>
+          <div>
+            <p class="helpline">Helpline</p>
+            <p class="phone-number">+123-456-7890</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- banner section -->
+ 
+<section class="hero-banner">
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+    
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-12 hero-text-section">
+              <h6 class="text-uppercase mb-3">Summer Sale is on</h6>
+              <h1 class="display-3 fw-bold mb-4">
+                Discover Men's <br> Latest Fashion
+              </h1>
+              <a href="#" class="btn btn-explore">Explore Now</a>
+            </div>
+
+            <div class="col-lg-6 col-md-6 col-sm-12 col-12 position-relative text-center">
+              <div class="main-circle-bg"></div>
+              <img src="new_banner1-removebg-preview.png" class="model-img" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+       <div class="carousel-item ">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-12 hero-text-section">
+              <h6 class="text-uppercase mb-3">Summer Sale is on</h6>
+              <h1 class="display-3 fw-bold mb-4">
+                Discover Men's <br> Latest Fashion
+              </h1>
+              <a href="#" class="btn btn-explore">Explore Now</a>
+            </div>
+
+            <div class="col-lg-6 col-md-6 col-sm-12 col-12 position-relative text-center">
+              <div class="main-circle-bg"></div>
+              <img src="newbanner2-removebg-preview.png" class="model-img" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item ">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-12 hero-text-section">
+              <h6 class="text-uppercase mb-3">Summer Sale is on</h6>
+              <h1 class="display-3 fw-bold mb-4">
+                Discover Men's <br> Latest Fashion
+              </h1>
+              <a href="#" class="btn btn-explore">Explore Now</a>
+            </div>
+
+            <div class="col-lg-6 col-md-6 col-sm-12 col-12 position-relative text-center">
+              <div class="main-circle-bg"></div>
+              <img src="new_banner1-removebg-preview.png" class="model-img" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Custom Arrows -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="circle-left">
+        <i class="fa-solid fa-angle-left"></i>
+      </span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="circle-right">
+        <i class="fa-solid fa-angle-right"></i>
+      </span>
+    </button>
+
+  </div>
+</section>
+
+<!-- banner2 -->
+ <section class="services-banner py-5">
+    <div class="container">
+        <div class="row  text-md-start text-sm-start">
+            <div class="col-lg-3 col-md-3 mb-4 mb-lg-0 d-flex align-items-center justify-content-center">
+                <div class="service-icon me-3">
+                  <i class="fa-solid fa-truck"></i>
+                </div>
+                <div class="service-text">
+                    <h5 class="mb-1">Free Shipping</h5>
+                    <p class="mb-0 text-muted">Ut enim ad minim veniam liquip ami tomader</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-3 col-sm-12 col-12 mb-4 mb-lg-0 d-flex align-items-center justify-content-center">
+                <div class="service-icon me-3">
+                 <i class="fa-regular fa-credit-card"></i>
+                </div>
+                <div class="service-text">
+                    <h5 class="mb-1">Secure Payments</h5>
+                    <p class="mb-0 text-muted">Eonim ad minim veniam liquip tomader</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-3 col-sm-12 mb-4 mb-md-0 d-flex align-items-center justify-content-center">
+                <div class="service-icon me-3">
+                   
+                      <i class="fa-regular fa-headphones"></i>
+                </div>
+                <div class="service-text">
+                    <h5 class="mb-1">Easy Returns</h5>
+                    <p class="mb-0 text-muted">Be enim ad minim veniam liquipa ami tomader</p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-3 col-sm-12 col-12 d-flex align-items-center justify-content-center">
+                <div class="service-icon me-3">
+                <i class="fa-regular fa-clock"></i>
+                </div>
+                <div class="service-text">
+                    <h5 class="mb-1">24/7 Support</h5>
+                    <p class="mb-0 text-muted">Going toed minim veniam liquip exea ami toma</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- shop 1 feature area --><section class="latest-arrival  py-sm-0 py-lg-5 py-md-4 ">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <div>
+                <h2 class="title-text">Latest Arrival</h2>
+                <p class="subtitle-text text-muted">Showing our latest arrival on this summer</p>
+            </div>
+            <div class="nav-controls">
+                <button class="nav-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="nav-btn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-3 col-md-3 col-sm-12 col-12">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <span class="badge-tag tag-red">-$49</span>
+                        <span class="badge-tag tag-grey right">SALE</span>
+                        <img src="shirt.jpg">
+                        <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <div class="rating-stars mb-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="review-count">10 Reviews</span>
+                        </div>
+                        <h6 class="product-title">Men's blue cotton t-shirt</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$49</span>
+                            <span class="price-old">$60</span>
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+              <div class="col-md-3 col-lg-3 col-12 col-sm-12">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                      <span class="badge-tag tag-red">HOT</span>
+                        <img src="men1.jpg" alt="Blue T-shirt">
+                        <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <div class="rating-stars mb-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="review-count">10 Reviews</span>
+                        </div>
+                        <h6 class="product-title">Ulina black clean t-shirt</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$14</span>
+                            <span class="price-old">$30</span>
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+              <div class="col-md-3 col-lg-3 col-sm-12 col-12">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <span class="badge-tag tag-grey right">New</span>
+                        <img src="men2.jpg" alt="Blue T-shirt">
+                        <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <div class="rating-stars mb-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="review-count">10 Reviews</span>
+                        </div>
+                        <h6 class="product-title">Apple White jacket</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$39</span>
+                            <span class="price-old">$57</span>
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="col-md-3 col-lg-3 col-sm-12 col-12">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                         <img src="girl.jpg" alt="Blue T-shirt">
+                            <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h6 class="product-title">Ulina black clean t-shirt</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$29</span>
+                           
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+    </div>
+</section>
+<!-- fasion collection -->
+
+<section class="collection-section py-5">
+        <div class="container">
+            <div class="row g-4 align-items-stretch">
+
+                <!-- LEFT COLUMN -->
+                <div class="col-lg-4 d-flex flex-column gap-4">
+
+                    <div class="collection-card small">
+                        <span class="tag">Get 40% Off</span>
+                        <h4>Man’s Latest Collection</h4>
+                        <a href="#">SHOP NOW →</a>
+                        <div class="circle">
+                            <img src="first.png" alt="">
+                        </div>
+                    </div>
+
+                    <div class="collection-card big " style="height: 62%;">
+                        <div class="circle big-circle-2">
+                            <img src="third.png" alt="">
+                        </div>
+                        <span class="tag" style="margin-top: 52px;">New Arrival</span>
+                        <h4>Exclusive Shoes Collection</h4>
+                        <a href="#">EXPLORE NOW →</a>
+                    </div>
+
+                </div>
+
+                <!-- CENTER COLUMN -->
+                <div class="col-lg-4 d-flex flex-column gap-4">
+
+                    <div class="collection-card big  text-center" style="height: 62%;">
+                        <span class="tag">Couple Fashion</span>
+                        <h3>Best Collection for Stylish Couple</h3>
+                        <a href="#">EXPLORE NOW →</a>
+                        <div class="circle big-circle">
+                            <img class="center" src="couple.png" alt="">
+                        </div>
+                    </div>
+
+                    <div class="collection-card small">
+                        <span class="tag">Get 40% Off</span>
+                        <h4>Ulina Trendy Sunglass</h4>
+                        <a href="#">SHOP NOW →</a>
+                        <div class="circleglasses">
+                            <img src="glasses.png" alt="">
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+
+
+
+                <!-- RIGHT COLUMN -->
+                <div class="col-lg-4 d-flex flex-column gap-4">
+
+                    <div class="collection-card small">
+                        <span class="tag">Be Stylish</span>
+                        <h4>Girl’s Latest Fashion</h4>
+                        <a href="#">SHOP NOW →</a>
+                        <div class="circle-r3">
+                            <img src="new_banner1-removebg-preview.png" alt="">
+                        </div>
+                    </div>
+
+                    <div class="collection-card small" style="height: 62%; text-align: center;">
+                        <span class="tag">New in 2022</span>
+                        <h4>Discover New Bag Collection</h4>
+                        <a href="#">EXPLORE NOW →</a>
+                        <div class="circler2">
+                            <img src="ba.png" alt="">
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+</section>
+<!-- feature product -->
+ <section class="featured-product py-lg-5 py-md-4 py-sm-2">
+    <div class="container">
+        <div class="row align-items-center">
+            
+            <div class="col-lg-6  col-md-6 col-12 col-sm-12 text-start">
+                <span class="text-muted small fw-bold mb-2 d-block">Featured Product</span>
+                <h1 class="display-5  mb-3 product-title">Ulima Fashionable Jeans</h1>
+                <p class="text-muted mb-4 pe-lg-5">
+                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi 
+                    ut aliquip ex ea commodo consequa uis aute irure dolor
+                </p>
+                
+                <div class="price-section d-flex align-items-center mb-4">
+                    <h2 class="price-dollar me-3">$199</h2>
+                    <span class="price-less text-decoration-line-through">$399</span>
+                    <a href="#" class="button-buy ms-4">BUY NOW</a>
+                </div>
+
+                <div class="countdown-wrap">
+                    <p class="small text-muted mb-2">Ends in</p>
+                    <div class="d-flex gap-lg-3 gap-md-3 gap-2 gap-sm-2 main-timmer">
+                        <div class="timer-box">
+                            <span class="number">2</span>
+                            <span class="label">DAYS</span>
+                        </div>
+                        <span class="divider">:</span>
+                        <div class="timer-box">
+                            <span class="number">17</span>
+                            <span class="label">HRS</span>
+                        </div>
+                        <span class="divider">:</span>
+                        <div class="timer-box">
+                            <span class="number">32</span>
+                            <span class="label">MINS</span>
+                        </div>
+                        <span class="divider">:</span>
+                        <div class="timer-box">
+                            <span class="number">15</span>
+                            <span class="label">SECS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 col-md-6 col-sm-12 col-12 position-relative text-center mt-5 mt-lg-0">
+                <div class="circle-bg"></div>
+                <img src="table.png" alt="Featured Product" class="img-fluid position-relative featured-img">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- catagroies shop section -->
+ <!-- shop 1 feature area --><section class="latest-arrival">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <div>
+                <h2 class="title-text">Popular Products</h2>
+                <p class="subtitle-text text-muted">Showing our latest arrival on this summer</p>
+            </div>
+          <div class="catagories">
+  <a href="#" data-filter="all" class="active">All</a>
+  <a href="#" data-filter="men">Men</a>
+  <a href="#" data-filter="women">Women</a>
+  <a href="#" data-filter="kids">Kids</a>
+  <a href="#" data-filter="accessories">Accessories</a>
+</div>
+        </div>
+
+        <div class="row g-4 accessories">
+            <div class="col-md-3 col-lg-3 col-sm-12 col-12">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <span class="badge-tag tag-red">-$49</span>
+                        <span class="badge-tag tag-grey right">SALE</span>
+                        <img src="shirt.jpg">
+                        <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <div class="rating-stars mb-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="review-count">10 Reviews</span>
+                        </div>
+                        <h6 class="product-title">Men's blue cotton t-shirt</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$49</span>
+                            <span class="price-old">$60</span>
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+              <div class="col-md-3  col-lg-3 col-12 col-sm-12">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                      <span class="badge-tag tag-red">HOT</span>
+                        <img src="men1.jpg" alt="Blue T-shirt">
+                        <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <div class="rating-stars mb-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="review-count">10 Reviews</span>
+                        </div>
+                        <h6 class="product-title">Ulina black clean t-shirt</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$14</span>
+                            <span class="price-old">$30</span>
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+              <div class="col-md-3 col-lg-3 col-12 col-sm-12 ">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <span class="badge-tag tag-grey right">New</span>
+                        <img src="men2.jpg" alt="Blue T-shirt">
+                        <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <div class="rating-stars mb-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="review-count">10 Reviews</span>
+                        </div>
+                        <h6 class="product-title">Apple White jacket</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$39</span>
+                            <span class="price-old">$57</span>
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="col-md-3 col-lg-3 col-12 col-sm-12">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                         <img src="girl.jpg" alt="Blue T-shirt">
+                            <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h6 class="product-title">Ulina black clean t-shirt</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$29</span>
+                           
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+            <!-- row two -->
+              <div class="row g-4 mt-2 pb-lg-5 pb-sm-1 pb-md-4">
+            <div class="col-md-3 col-lg-3 col-12 col-sm-12 ">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <span class="badge-tag tag-red">-$49</span>
+                        <span class="badge-tag tag-grey right">SALE</span>
+                        <img src="shirt.jpg">
+                        <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h6 class="product-title">Men's blue cotton t-shirt</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$49</span>
+                            <span class="price-old">$60</span>
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+              <div class="col-md-3 col-lg-3 col-12 col-sm-12 men">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                      <span class="badge-tag tag-red">HOT</span>
+                        <img src="men1.jpg" alt="Blue T-shirt">
+                        <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <div class="rating-stars mb-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="review-count">10 Reviews</span>
+                        </div>
+                        <h6 class="product-title">Ulina black clean t-shirt</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$14</span>
+                            <span class="price-old">$30</span>
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+              <div class="col-md-3 col-lg-3 col-12 col-sm-12 men">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                        <span class="badge-tag tag-grey right">New</span>
+                        <img src="men2.jpg" alt="Blue T-shirt">
+                        <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <div class="rating-stars mb-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            <span class="review-count">10 Reviews</span>
+                        </div>
+                        <h6 class="product-title">Apple White jacket</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$39</span>
+                            <span class="price-old">$57</span>
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="col-md-3 col-lg-3 col-12 col-sm-12 women kids">
+                <div class="product-card">
+                    <div class="img-wrapper">
+                         <img src="girl.jpg" alt="Blue T-shirt">
+                            <div class="overlay-icons">
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-solid fa-expand"></i></button>
+                            <button><i class="fa-solid fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h6 class="product-title">Ulina black clean t-shirt</h6>
+                        <div class="price-row mb-2">
+                            <span class="price-current">$29</span>
+                           
+                        </div>
+                        <div class="meta-footer d-flex justify-content-between align-items-center">
+                            <div class="color-dots">
+                                <span class="dot-blue"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-red"></span>
+                            </div>
+                            <div class="size-tags">
+                                <span>S</span><span>M</span><span>XL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+            
+    </div>
+</section>
+<!-- showcase -->
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<section class="shop-showcase py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-12 col-lg-6 col-12 col-sm-12">
+                <div class="showcase-card showcase-women">
+                    <div class="showcase-body">
+                        <span class="showcase-badge">Get 40% Off</span>
+                        <h2 class="showcase-title">Women's New <br> Collection</h2>
+                        <a href="#" class="showcase-link">
+                            <span class="arrow-icon">&gt;</span> SHOP NOW
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-12 col-lg-6 col-12 col-sm-12 ">
+                <div class="showcase-card showcase-men">
+                    <div class="showcase-body">
+                        <span class="showcase-badge">Stay Upto Date</span>
+                        <h2 class="showcase-title">Men's Trendy <br> Fashion</h2>
+                        <a href="#" class="showcase-link">
+                            <span class="arrow-icon">&gt;</span> SHOP NOW
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- categories section -->
+<section class="category-section py-lg-5 py-sm-1 py-1 py-md-4">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <div>
+                <h2 class="display-6 fw-normal text-secondary title-text">Shop By Category</h2>
+                <p class=" mb-0 sub-text">Showing our latest arrival on this summer</p>
+            </div>
+            <div class="nav-arrows">
+                <button class="btn btn-outline-secondary rounded-circle me-2">&lt;</button>
+                <button class="btn btn-outline-secondary rounded-circle">&gt;</button>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-6 col-md-3 col-sm-12 col-12 pt-3 ">
+                <div class="category-card text-center">
+                    <div class="category-img-wrapper mb-3">
+                        <img src="blog4.png" alt="Cloths" class="img-fluid ">
+                    </div>
+                    <h5 class="category-name mb-1">Cloths</h5>
+                    <p class="item-count  small">192 Items</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 pt-3">
+                <div class="category-card text-center">
+                    <div class="category-img-wrapper mb-3">
+                        <img src="blog3.png" alt="Bags" class="img-fluid ">
+                    </div>
+                    <h5 class="category-name mb-1">Bags</h5>
+                    <p class="item-count  small">192 Items</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 pt-3">
+                <div class="category-card text-center">
+                    <div class="category-img-wrapper mb-3">
+                        <img src="blog2.png" alt="Watches" class="img-fluid ">
+                    </div>
+                    <h5 class="category-name mb-1">Watches</h5>
+                    <p class="item-count  small">192 Items</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 pt-3">
+                <div class="category-card text-center">
+                    <div class="category-img-wrapper mb-3">
+                        <img src="blog1.png" alt="Jewellery" class="img-fluid ">
+                    </div>
+                    <h5 class="category-name mb-1">Jewellery</h5>
+                    <p class="item-count  small">192 Items</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- testimonial section -->
+ <section class="testimonial-section py-1 py-sm-1 py-md-5 py-lg-5">
+    <div class="container py-5 position-relative">
+        <div class="row align-items-center">
+            <div class="col-lg-4 mb-5 mb-lg-0 text-content">
+                <h2 class="display-6 fw-normal text-secondary mb-4">What Customers <br> Say About Us</h2>
+                <p class="text-muted mb-4 small-text">
+                    Bobore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitat ion ullamco laboris
+                </p>
+                <div class="nav-arrows d-flex gap-2">
+                    <button class="btn btn-outline-light rounded-circle shadow-sm">&lt;</button>
+                    <button class="btn btn-outline-light rounded-circle shadow-sm">&gt;</button>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card testimonial-card border-0 shadow-sm p-4 h-100">
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="quote-icon">“</span>
+                                <div class="stars text-warning">★★★★★</div>
+                            </div>
+                            <p class="testimonial-text fst-italic text-muted mb-4">
+                                Lorem ipsum dolor sit amet, conseet eotur adipisicing elit, sed do eiusmod tempor incididunt ut labore et doleore magna aliqua. Ut enim ad mire oknim veniam, quis nostrud exercitation ull mco laboris nisi ut aliquip.
+                            </p>
+                            <div class="d-flex align-items-center">
+                                <img src="girl.jpg" alt="Sanjida Ema" class="rounded-circle me-3 profile-img">
+                                <div>
+                                    <h6 class="mb-0 ">Sanjida Ema</h6>
+                                    <small class="text-muted">Journalist</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card testimonial-card border-0 shadow-sm p-4 h-100">
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="quote-icon">“</span>
+                                <div class="stars text-warning">★★★★★</div>
+                            </div>
+                            <p class="testimonial-text fst-italic text-muted mb-4">
+                                Lorem ipsum dolor sit amet, conseet eotur adipisicing elit, sed do eiusmod tempor incididunt ut labore et doleore magna aliqua. Ut enim ad mire oknim veniam, quis nostrud exercitation ull mco laboris nisi ut aliquip.
+                            </p>
+                            <div class="d-flex align-items-center">
+                                <img src="men.png" alt="Mike Anderson" class="rounded-circle me-3 profile-img">
+                                <div>
+                                    <h6 class="mb-0 ">Mike Anderson</h6>
+                                    <small class="text-muted">Web Developer</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pagination-dots mt-4 d-flex justify-content-center gap-2">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- news section -->
+ <section class="news-section py-5">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h2 class="section-title title-text ">Latest News</h2>
+                <p class="text-muted small subtitle-text">Showing our latest arrival on this summer</p>
+            </div>
+            <a href="#" class="btn btn-outline-secondary rounded-pill px-4 view-all-btn">VIEW ALL</a>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-6 col-md-6 col-12 col-sm-12">
+                <div class="news-card feature-card">
+                    <img src="newssectionimg.png" alt="News Image" class="img-fluid rounded-3">
+                    <div class="card-overlay p-4">
+                        <div class="meta-info mb-2">
+                            <span><i class="fa-regular fa-folder"></i> Shopping</span>
+                            <span class="ms-3"><i class="fa-regular fa-clock"></i> May 31, 2022</span>
+                            <span class="ms-3"><i class="fa-regular fa-user"></i> Jewel Khan</span>
+                        </div>
+                        <h3 class="news-title">When the musics over turn off the light</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 col-lg-6 col-12 col-sm-12">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="news-card border rounded-3 p-4 h-100">
+                            <div class="meta-info text-muted small mb-3">
+                                <span><i class="fa-regular fa-folder"></i> Shopping</span>
+                                <span class="ms-2"><i class="fa-regular fa-clock"></i> May 31, 2022</span>
+                            </div>
+                            <h4 class="small-news-title">When the musics over turn off the light</h4>
+                            <a href="#" class="read-more-link mt-auto"><i class="fa-solid fa-chevron-right"></i> READ MORE</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-12 col-sm-12">
+                        <div class="news-card border rounded-3 p-4 h-100">
+                            <div class="meta-info text-muted small mb-3">
+                                <span><i class="fa-regular fa-folder"></i> Shopping</span>
+                                <span class="ms-2"><i class="fa-regular fa-clock"></i> May 31, 2022</span>
+                            </div>
+                            <h4 class="small-news-title">When the musics over turn off the light</h4>
+                            <a href="#" class="read-more-link mt-auto"><i class="fa-solid fa-chevron-right"></i> READ MORE</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-12 col-sm-12">
+                        <div class="news-card border rounded-3 p-4 h-100">
+                            <div class="meta-info text-muted small mb-3">
+                                <span><i class="fa-regular fa-folder"></i> Shopping</span>
+                                <span class="ms-2"><i class="fa-regular fa-clock"></i> May 31, 2022</span>
+                            </div>
+                            <h4 class="small-news-title">When the musics over turn off the light</h4>
+                            <a href="#" class="read-more-link mt-auto"><i class="fa-solid fa-chevron-right"></i> READ MORE</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-12 col-sm-12">
+                        <div class="news-card border rounded-3 p-4 h-100">
+                            <div class="meta-info text-muted small mb-3">
+                                <span><i class="fa-regular fa-folder"></i> Shopping</span>
+                                <span class="ms-2"><i class="fa-regular fa-clock"></i> May 31, 2022</span>
+                            </div>
+                            <h4 class="small-news-title">When the musics over turn off the light</h4>
+                            <a href="#" class="read-more-link mt-auto"><i class="fa-solid fa-chevron-right"></i> READ MORE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- follow section -->
+ <section class="instagram-section text-center py-sm-1 py-lg-5 py-md-5 py-1">
+    <div class="container">
+        <h2 class="follow-text mb-4">Follow Us in Instagram <span class="handle">@Ulina</span></h2>
+        
+        <div class="row g-0 instagram-grid">
+            <div class="col">
+                <div class="insta-item">
+                    <img src="news5.jpg" class="" alt="Fashion 5">
+                </div>
+            </div>
+            <div class="col">
+                <div class="insta-item">
+                    <img src="news2.jpg" class="" alt="Fashion 2">
+                </div>
+            </div>
+            <div class="col">
+                <div class="insta-item">
+                    <img src="news3.jpg" class="img-fluid" alt="Fashion 3">
+                </div>
+            </div>
+            <div class="col">
+                <div class="insta-item">
+                    <img src="news4.jpg" class="" alt="Fashion 4">
+                </div>
+            </div>
+            <div class="col">
+                <div class="insta-item">
+                    <img src="news5.jpg" class="" alt="Fashion 5">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- logo -->
+ <section class="brand-logos py-5">
+    <div class="container">
+        <div class="row align-items-center justify-content-center text-center g-4">
+            <div class="col-6 col-md-2">
+                <img src="logo1.jpg" alt="Brog" class="img-fluid brand-img">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="logo2.jpg" alt="Magner" class="img-fluid brand-img grayscale">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="lgo3.jpg" alt="Vonica" class="img-fluid brand-img grayscale">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="logo4.jpg" alt="Foxer" class="img-fluid brand-img grayscale">
+            </div>
+            <div class="col-6 col-md-2">
+                <img src="logo5.jpg" alt="Katerio" class="img-fluid brand-img grayscale">
+            </div>
+        </div>
+    </div>
+</section>
+<!-- footer -->
+<footer class="main-footer text-white-50 pt-5 pb-2">
+    <div class="container">
+
+        <!-- FOOTER TOP -->
+        <div class="row g-4 g-lg-5 mb-2">
+
+            <!-- COLUMN 1 -->
+            <div class="col-lg-3 col-md-6">
+                <h2 class="text-white mb-3"> 
+                    <i class="fa-solid fa-u footer-u"></i> Ulina</h2>
+                <p class="small mb-4">
+                    Quis nostrud exercitation ullamco boris<br>
+                    nisi ut aliquip ex ea commodo conse.
+                </p>
+
+                <div class="newsletter-input position-relative">
+                    <input type="email" class="form-control ps-5" placeholder="Your email here">
+                    <i class="fa-solid fa-envelope input-icon"></i>
+                </div>
+
+                <div class="d-flex gap-3 mt-4">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- COLUMN 2 -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="text-white mb-4">Address</h5>
+                <p class="small mb-2">
+                    <i class="bi bi-geo-alt me-2"></i>
+                    20, Awesome Road, New York, Usa 4D BS3
+                </p>
+                <p class="small mb-2">
+                    <i class="bi bi-telephone me-2 "></i>
+                    +123 456 7890
+                </p>
+                <p class="small">
+                    <i class="bi bi-envelope me-2"></i>
+                    hello@ulina.com
+                </p>
+            </div>
+
+            <!-- COLUMN 3 -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="text-white mb-4">Useful Links</h5>
+                <ul class="list-unstyled small">
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Shop Coupon</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">About us</a></li>
+                    <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Career</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Supports</a></li>
+                </ul>
+            </div>
+
+            <!-- COLUMN 4 -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="text-white mb-4">Categories</h5>
+
+                <div class="row small">
+                    <div class="col-6">
+                        <ul class="list-unstyled">
+                            <li class="mb-2">Men</li>
+                            <li class="mb-2">Women</li>
+                            <li class="mb-2">Kids</li>
+                            <li>Accessories</li>
+                        </ul>
+                        
+                    </div>
+
+                    <div class="col-6">
+                        <ul class="list-unstyled">
+                            <li class="mb-2">Bags</li>
+                            <li class="mb-2">Jewellery</li>
+                            <li class="mb-2">Cloths</li>
+                            <li>Beauty Items</li>
+                        </ul>
+                        
+
+                       
+                </div>
+            </div>
+             <div class="mt-3 payment-icons d-flex justify-content-end gap-2">
+                        <span>paypal</span>
+                        <span>pay</span>
+                        <span>pay</span>
+                        <span>visa</span>
+                        <span>Stripe</span>
+                        <span>visa</span>
+                      
+                    </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <!-- FOOTER BOTTOM -->
+        <div class="row small align-items-center">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                All rights reserved <span class="text-white">Ulina</span> © 2022
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <a href="#" class="text-white-50 text-decoration-none mx-2 last-f-page">Terms & Condition</a>
+                <a href="#" class="text-white-50 text-decoration-none mx-2 last-f-page">Privacy Policy</a>
+                <a href="#" class="text-white-50 text-decoration-none mx-2 last-f-page">Legal</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html
